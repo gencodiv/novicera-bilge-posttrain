@@ -1,0 +1,39 @@
+{
+  "hf_models": [
+    {
+      "id": "GencoDiv/novicera-tr-math-bilge9b-lora-v0.1",
+      "url": "https://huggingface.co/GencoDiv/novicera-tr-math-bilge9b-lora-v0.1",
+      "stage": "Stage 1 (r=64 LoRA + 16 KB fp32 lm_head_eos_row.pt, 100% Apache-2.0/MIT data)",
+      "gsm8k_tr_100": 0.59,
+      "zonay_50_eos": 1.0
+    },
+    {
+      "id": "GencoDiv/novicera-tr-reasoning-bilge9b-lora-v0.2",
+      "url": "https://huggingface.co/GencoDiv/novicera-tr-reasoning-bilge9b-lora-v0.2",
+      "stage": "Stage 1 -> Stage 2 v2 (34 VG families + 42% math replay) -> Stage 3 Inline GRPO v2 (G=8, 200 updates)",
+      "gsm8k_tr_100": 0.61,
+      "zonay_50_eos": 1.0
+    }
+  ],
+  "hf_discussions": [
+    {
+      "target": "BILGEM-AI/Bilge-9B-base PR #9 (comment)",
+      "url": "https://huggingface.co/BILGEM-AI/Bilge-9B-base/discussions/9",
+      "topic": "Empirical raw-logit (~216-228) confirmation of repetition_penalty=1.1 EOS suppression (~19.6 logit drop on id=1)"
+    },
+    {
+      "target": "BILGEM-AI/Bilge-9B-base Discussion #23",
+      "url": "https://huggingface.co/BILGEM-AI/Bilge-9B-base/discussions/23",
+      "topic": "Official chat_template.jinja (<think>/<tool_call>) & untied lm_head EOS calibration recipe (fp32 row delta on 24 GB GPUs)"
+    },
+    {
+      "target": "BILGEM-AI/BILGE-Wiki-Tr-Plus Discussion #2",
+      "url": "https://huggingface.co/datasets/BILGEM-AI/BILGE-Wiki-Tr-Plus/discussions/2",
+      "topic": "License metadata clarification: cc-by-4.0 card tag vs Wikipedia CC BY-SA 4.0 ShareAlike"
+    }
+  ],
+  "technical_article": {
+    "url": "https://novicera.com/blog/bilge-9b-base-turkce-matematik-lora/",
+    "language": "tr"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "gate": "gate6_audit_s2v2_grpo_v2_l4",
+  "verdict": "PASS_NEW_GSM8K_RECORD_61_AND_TEXTILE_NLL_217_TRADEOFF_VG_ID",
+  "model": "BILGEM-AI/Bilge-9B-base@80a1afcddd45b33cebad7924d3233316d33dde88",
+  "parent_stage1": "runs/bilge-full-s1s2-grpo-l4/stage1/",
+  "gpu": "NVIDIA L4 (23.66 GB)",
+  "wall_time": "2h52m45s",
+  "cost_cu": 8.23,
+  "vm_state": "stopped (0 active sessions, 0.00/hr)",
+  "comparison_vs_v1": {
+    "v1_grpo": {
+      "zonay_nll": 1.4923,
+      "zonay_eos": 1.0,
+      "gsm8k_tr_100": 0.55,
+      "gsm8k_eos": 0.98,
+      "textile_mean_nll": 2.8616,
+      "textile_v8_nll": 2.4615,
+      "textile_t5_nll": 4.3911,
+      "textile_eos": 0.9167,
+      "textile_eos_top1": 0.988,
+      "over_ask": "1/11",
+      "vg_val_id_num": 0.8864,
+      "vg_val_id_rew": 0.9667,
+      "vg_val_ood_num": 0.3182,
+      "vg_val_ood_rew": 0.8
+    },
+    "v2_stage2": {
+      "zonay_nll": 1.4976,
+      "zonay_eos": 1.0,
+      "gsm8k_tr_100": 0.58,
+      "gsm8k_eos": 0.96,
+      "textile_mean_nll": 2.1703,
+      "textile_v8_nll": 2.5748,
+      "textile_t5_nll": 0.6239,
+      "textile_eos": 0.9167,
+      "textile_eos_top1": 1.0,
+      "over_ask": "0/11",
+      "vg_val_id_num": 0.5227,
+      "vg_val_id_rew": 0.8458,
+      "vg_val_ood_num": 0.2045,
+      "vg_val_ood_rew": 0.7667
+    },
+    "v2_grpo": {
+      "updates": 200,
+      "prompts_seen": 453,
+      "mean_kl": 0.0206,
+      "rollout_eos": 0.9992,
+      "zonay_nll": 1.4953,
+      "zonay_eos": 1.0,
+      "gsm8k_tr_100": 0.61,
+      "gsm8k_eos": 0.98,
+      "textile_mean_nll": 2.1658,
+      "textile_v8_nll": 2.5724,
+      "textile_t5_nll": 0.6115,
+      "textile_eos": 0.9583,
+      "textile_eos_top1": 1.0,
+      "over_ask": "0/11",
+      "vg_val_id_num": 0.4545,
+      "vg_val_id_rew": 0.8342,
+      "vg_val_ood_num": 0.2273,
+      "vg_val_ood_rew": 0.7733
+    }
+  },
+  "raw_output_audit_notes": [
+    "E09-05 (ESPR 2024/1781): crisp and accurate, names delegated acts.",
+    "E03-07 (CIE76 vs CMC(2:1)): crisp and technically exact.",
+    "W2-B15 (light cabinet): crisp and accurate.",
+    "W2-G15: fixed runaway, stopped cleanly in 40 tokens (v1 hit 512).",
+    "W2-G04: still greedy-loops '3,5 parça / 700 parça = %0,5.' to 512 tokens (no repeat penalty).",
+    "E06-03 (EOQ): computed sqrt(1,000,000) as 223.61 (arithmetic slip).",
+    "E01-05 (Tex/diameter): used sqrt(2*Tex) instead of ratio sqrt(Tex2/Tex1)."
+  ]
+}

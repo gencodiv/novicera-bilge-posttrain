@@ -1,0 +1,14 @@
+{%- for m in messages -%}
+{{- '<|im_start|>' + m.role + '\n' -}}
+{%- if loop.first and tools -%}{{- tools|tojson + '\n' -}}{%- endif -%}
+{%- if m.role == 'assistant' -%}
+{%- generation -%}
+{%- if m.tool_calls -%}
+{%- for c in m.tool_calls -%}{{- '<tool_call>' + (c.function|tojson) + '</tool_call>' -}}{%- endfor -%}
+{%- else -%}{{- m.content -}}{%- endif -%}
+{{- '<|im_end|>' -}}
+{%- endgeneration -%}
+{%- else -%}{{- m.content + '<|im_end|>' -}}{%- endif -%}
+{{- '\n' -}}
+{%- endfor -%}
+{%- if add_generation_prompt -%}{{- '<|im_start|>assistant\n' -}}{%- endif -%}

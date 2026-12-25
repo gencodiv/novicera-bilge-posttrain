@@ -1,0 +1,20 @@
+{
+  "model": "BILGEM-AI/Bilge-gemma3-27b-translate",
+  "snapshot": "eeb5e232921a1a6c7e56f97a6e4d142fac020bd3",
+  "hardware": "Apple M4 Max (128 GB Unified Memory), MLX 0.31.2 BF16",
+  "peak_memory_gb": 54.2,
+  "load_sec": 11.08,
+  "total_sec": 148.55,
+  "avg_sec_per_row": 6.87,
+  "rows_total": 20,
+  "structural_pass": 20,
+  "placeholder_exact_survival": "20/20",
+  "json_tool_blocks_valid": "3/3",
+  "latex_blocks_preserved": "3/3",
+  "think_tags_preserved": "2/2",
+  "manual_semantic_audit": {
+    "severe_meaning_or_syntax_errors": 3,
+    "domain_terminology_slips": 5,
+    "root_cause": "Untyped __P1__ number/unit masking hides context (e.g., 'at 180 g/m²' translated as '180 g/m² fiyatında') and prevents Turkish suffix vowel harmony."
+  }
+}

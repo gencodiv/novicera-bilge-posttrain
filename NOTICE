@@ -1,0 +1,18 @@
+Bilge-9B-Base & Bilge Model Family
+Copyright © 2026 TÜBİTAK BİLGEM
+
+Base model provided under the TÜBİTAK Bilge Community License Agreement
+(identifier: bilge-community-1.0). See BILGE_COMMUNITY_LICENSE.txt and TRADEMARK.md.
+
+Bilge ile geliştirilmiştir / Built with Bilge — https://bilge.gov.tr/license
+
+---
+novicera-bilge-posttrain
+Copyright © 2026 Novicera (Genco Divrikli)
+
+Independent community engineering, post-training recipes, Decimal-verified
+Turkish reasoning generators (VG01–VG40), inline Pure-PyTorch GRPO/RLVR trainer,
+and BF16 evaluation receipts for BILGEM-AI/Bilge-9B-base.
+
+This repository is NOT an official TÜBİTAK BİLGEM release and is NOT endorsed,
+sponsored, certified, or validated by TÜBİTAK or TÜBİTAK BİLGEM.

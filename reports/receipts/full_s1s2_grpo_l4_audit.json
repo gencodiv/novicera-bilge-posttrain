@@ -1,0 +1,75 @@
+{
+  "gate": "gate6_audit_full_s1s2_grpo_l4",
+  "verdict": "PASS_REPRODUCIBLE_CHAIN_STRONG_VG_GAIN_OPEN_REASONING_MIXED",
+  "model": "BILGEM-AI/Bilge-9B-base@80a1afcddd45b33cebad7924d3233316d33dde88",
+  "gpu": "NVIDIA L4 (23.66 GB)",
+  "wall_time": "5h55m19s",
+  "cost_cu": 16.29,
+  "vm_state": "stopped (0 active sessions, 0.00/hr)",
+  "artifacts_saved": {
+    "stage1": "runs/bilge-full-s1s2-grpo-l4/stage1/ (721 MB + lm_head_eos_row.pt)",
+    "stage2": "runs/bilge-full-s1s2-grpo-l4/stage2/ (361 MB + lm_head_eos_row.pt)",
+    "stage3_grpo": "runs/bilge-full-s1s2-grpo-l4/stage3_grpo/ (361 MB + lm_head_eos_row.pt)",
+    "reload_manifest": "runs/bilge-full-s1s2-grpo-l4/reload_manifest.json"
+  },
+  "metrics": {
+    "stage1": {
+      "zonay_50_nll": 1.4622,
+      "zonay_50_eos": 1.0,
+      "gsm8k_tr_100": 0.59,
+      "gsm8k_tr_eos": 0.96,
+      "textile_v8_nll": 2.7254,
+      "textile_eos": 0.9583,
+      "over_ask": "0/11",
+      "vg_val_id_num": 0.3409,
+      "vg_val_id_rew": 0.6592,
+      "vg_val_ood_num": 0.2727,
+      "vg_val_ood_rew": 0.6525
+    },
+    "stage2": {
+      "zonay_50_nll": 1.494,
+      "zonay_50_eos": 1.0,
+      "gsm8k_tr_100": 0.55,
+      "gsm8k_tr_eos": 0.97,
+      "textile_v8_nll": 2.459,
+      "textile_eos": 0.9583,
+      "over_ask": "0/11",
+      "vg_val_id_num": 0.7273,
+      "vg_val_id_rew": 0.9158,
+      "vg_val_id_miss": 1.0,
+      "vg_val_id_conf": 1.0,
+      "vg_val_ood_num": 0.2955,
+      "vg_val_ood_rew": 0.7933,
+      "vg_val_ood_miss": 1.0,
+      "vg_val_ood_conf": 1.0
+    },
+    "stage3_grpo": {
+      "updates": 151,
+      "prompts_seen": 450,
+      "group_size": 8,
+      "mean_kl": 0.0153,
+      "rollout_eos": 0.9975,
+      "zonay_50_nll": 1.4923,
+      "zonay_50_eos": 1.0,
+      "gsm8k_tr_100": 0.55,
+      "gsm8k_tr_eos": 0.98,
+      "textile_v8_nll": 2.4615,
+      "textile_eos": 0.9167,
+      "over_ask": "1/11",
+      "vg_val_id_num": 0.8864,
+      "vg_val_id_rew": 0.9667,
+      "vg_val_id_miss": 1.0,
+      "vg_val_id_conf": 1.0,
+      "vg_val_ood_num": 0.3182,
+      "vg_val_ood_rew": 0.8,
+      "vg_val_ood_miss": 1.0,
+      "vg_val_ood_conf": 1.0
+    }
+  },
+  "raw_output_audit_notes": [
+    "E09-05 (ESPR 2024/1781): accurate distinction between framework regulation and textile-specific delegated acts.",
+    "E06-03 (EOQ): computed Q*=1.000 adet correctly, then erred on comparison ('250 kat' instead of '2 kat').",
+    "E01-05 (Tex/diameter): set up m=k*A and m=k*d^2 correctly, then algebra slipped to m=k*(m/m)^2.",
+    "W2-G15 & W2-G04: hit 512-token cap without EOS (causing textile_val eos_rate=91.7%)."
+  ]
+}
